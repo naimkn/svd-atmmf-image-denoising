@@ -14,4 +14,4 @@ DOI: https://doi.org/10.1007/s11042-023-17902-5
 ## Quick Start
 ```bash
 pip install -r requirements.txt
-python scripts/run_benchmark.py --image data/cameraman.png --noise 0.5 --alpha 6
+python script/run_benchmark.py --image data/cameraman.png --noise 0.5 --alpha 6
